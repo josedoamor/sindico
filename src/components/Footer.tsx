@@ -66,7 +66,7 @@ const Footer = () => {
               Contato
             </h4>
             <div className="space-y-2 text-background/50 text-sm">
-              <p>Renan: +55 48 99147-3703</p>
+              <p>Renan: +55 48 99132-9316</p>
               <p>Sheila: +55 48 98459-8837</p>
               <p>renan.andre.s@outlook.com.br</p>
               <p>shhe171814@gmail.com</p>
